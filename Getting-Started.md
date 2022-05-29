@@ -2,4 +2,5 @@
 - [Invite Me!](https://discord.com/oauth2/authorize?client_id=789196560415064085&scope=bot&permissions=278099520576)
 - [Community and Support](https://discord.gg/7UeV8jFz6m)
 - **Main Language:** `American English`; changeable to `Portuguese Brazilian`.
+- **Default Prefix:** `.`
 - Made in [JavaScript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript) using the [eris](https://abal.moe/Eris/docs/0.16.1/getting-started) library.
