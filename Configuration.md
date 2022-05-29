@@ -1,4 +1,3 @@
-## Configure me on your server!
 `[channel]` - mention or channel ID
 
 `[language]` - `pt` to Brazilian Portuguese, `en` to American English
