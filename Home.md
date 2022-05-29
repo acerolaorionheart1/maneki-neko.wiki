@@ -1,1 +1,1 @@
-Welcome to the meow-rp wiki!
+- [Getting Started](https://github.com/Levi0100/meow-rp/wiki/Getting-Started)
