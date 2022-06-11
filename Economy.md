@@ -15,7 +15,7 @@
 - `.oddeven bet`
   - Bet playing granex odd or even with someone
 - `.pay`
-  - `Give granex to someone`
+  - Give granex to someone
 - `.rob`
   - Rob someone's granex
 - `.shop`
