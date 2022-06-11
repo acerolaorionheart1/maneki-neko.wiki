@@ -10,3 +10,8 @@
 - Global economy
 - Each server is like a city; this city (server) may have a delegate (or more), a policeman (or more), a fireman (or more). You can add a delegate on your server creating a role named `MeowSheriff` and giving it to someone; and you can add a colonel of firemen creating a role named `MeowColonel` and giving to someone. To add more policemen and more firemen, use the `.addpolice` and `.addfireman` commands.
   - If the roles `MeowSheriff` and `MeowColonel` exist and the message's author don't have any of these roles, I'll ignore. Else, the command will work if the message's author has the `Ban Members` permission.
+  - Initially, each city has 10 vacancies for firefighters and policemen. To be able to open +10 vacancies, it's necessary for the city to raise +10 levels.
+  - For example, if the city upgrades to level 10, it will now have 20 slots for firefighters and police officers. If the city upgrades to level 20, it will now have 30 slots, and so on...
+- Some RP commands use up some energy points. So it's important that you keep an eye on the percentage of your energy from the `.profile` command.
+  - **"But what happens if life comes in at 0%?"** you might be wondering. The user dies. And when he dies, he is not able to interact with the bot for 1 hour. After this time has passed, he can use the commands again.
+  - If user isn't dead, and the energy percentage is less than 100%, his energy will increase by 5% every 1 hour.
