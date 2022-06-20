@@ -10,8 +10,8 @@
 # Bot Guidelines
 **The following actions will not be tolerated!**
 - Flood or spam commands.
-- Try in any way to harm Meow.
-- Offend or sexualize Meow.
+- Try in any way to harm Maneki Neko.
+- Offend or sexualize Maneki Neko.
   - And no, my friend, spreading gratuitous hate is not constructive criticism. Trying to disguise offenses with it will be a complete waste of time.
 - Try to impersonate Meow's creator or someone from the support team.
 - Using Meow features to break Discord's [Terms of Service](https://discord.com/terms).
