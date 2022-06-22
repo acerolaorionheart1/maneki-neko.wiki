@@ -6,6 +6,8 @@
 - **Default Prefix:** `.`
 - Made in [JavaScript](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript) using the [eris](https://abal.moe/Eris/) library.
 
+[![DevServer](https://discordapp.com/api/guilds/721384921679265833/widget.png?style=shield)](https://discord.gg/7UeV8jFz6m)
+
 # How It Works
 - Global economy
 - Each server is like a city; this city (server) may have a delegate (or more), a policeman (or more), a fireman (or more). You can add a delegate on your server creating a role named `ManekiSheriff` and giving it to someone; and you can add a colonel of firemen creating a role named `ManekiColonel` and giving to someone. To add more policemen and more firemen, use the `.addpolice` and `.addfireman` commands.
