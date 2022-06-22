@@ -1,0 +1,11 @@
+## Commands
+- `.avatar`
+  - Shows a user's avatar
+- `.botinfo`
+  - Shows the Maneki Neko's informations
+- `.guildinfo`
+  - Shows the guild's informations
+- `.help`
+  - Shows the list of commands
+- `.userinfo`
+  - Shows the user's informations
