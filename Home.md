@@ -4,3 +4,4 @@
 - **[Economy](https://github.com/Levi0100/meow-rp/wiki/Economy)**
 - **[Miscellaneous](https://github.com/Levi0100/meow-rp/wiki/Miscellaneous)**
 - **[Roleplay](https://github.com/Levi0100/maneki-neko/wiki/Roleplay)**
+- **[Social](https://github.com/Levi0100/maneki-neko/wiki/Social)**
