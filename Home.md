@@ -12,6 +12,5 @@
 
 ### Do you need help?
 Enter in our **Community and Support** server
-<div>
- <a href="https://discord.gg/7UeV8jFz6m" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a>  
-</div>
+
+[![DevServer](https://discordapp.com/api/guilds/721384921679265833/widget.png?style=shield)](https://discord.gg/7UeV8jFz6m)
