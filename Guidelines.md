@@ -13,8 +13,8 @@
 - Try in any way to harm Maneki Neko.
 - Offend or sexualize Maneki Neko.
   - And no, my friend, spreading gratuitous hate is not constructive criticism. Trying to disguise offenses with it will be a complete waste of time.
-- Try to impersonate Meow's creator or someone from the support team.
-- Using Meow features to break Discord's [Terms of Service](https://discord.com/terms).
+- Try to impersonate Maneki Neko's creator or someone from the support team.
+- Using Maneki Neko features to break Discord's [Terms of Service](https://discord.com/terms).
 - Trying to evade punishments by using alternate accounts. Doing so will only make your chance of being removed from the blacklist drop to 0%.
 
 # What happens when you break the guidelines?
